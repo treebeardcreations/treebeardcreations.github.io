@@ -1,0 +1,76 @@
+media:
+  input: content/images
+  output: /images
+content:
+  - name: home
+    label: Home
+    type: file
+    path: content/_index.md
+  - name: about
+    label: About
+    type: file
+    path: content/about.md
+  - name: carving
+    label: Carving
+    type: file
+    path: content/carving.md
+  - name: compost-loo
+    label: Compost Loo
+    type: file
+    path: content/compostLoo.md
+  - name: staircase
+    label: Staircase
+    type: file
+    path: content/staircase.md
+  - name: cludgy
+    label: Cludgy
+    type: file
+    path: content/cludgy.md
+    fields:
+      - name: title
+        type: string
+      - name: subtitle
+        type: string
+      - name: date
+        type: date
+      - name: bigimg
+        type: object
+        list: true
+        fields:
+          - name: src
+            type: image
+          - name: desc
+            type: string
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+  - name: vernacular
+    label: Vernacular
+    type: file
+    path: content/vernacular.md
+    fields:
+      - name: title
+        type: string
+      - name: subtitle
+        type: string
+      - name: date
+        type: date
+      - name: bigimg
+        type: object
+        list: true
+        fields:
+          - name: src
+            type: image
+          - name: desc
+            type: string
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
